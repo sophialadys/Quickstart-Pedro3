@@ -1,7 +1,9 @@
 repositories {
     mavenCentral()
-    maven { url 'https://repo.dairy.foundation/releases/'}
-    google() // Needed for androidx
+    google()
+    maven { url = 'https://maven.brott.dev/' }
+    maven { url = 'https://repo.dairy.foundation/releases' }
+    maven { url = 'https://repo.dairy.foundation/snapshots' }
 }
 
 dependencies {
@@ -17,4 +19,5 @@ dependencies {
 
     implementation 'com.pedropathing:revhub:3.0.2'
     implementation 'com.pedropathing:tuning:1.0.1'
+    implementation 'com.acmerobotics.dashboard:dashboard:0.4.17'
 }
