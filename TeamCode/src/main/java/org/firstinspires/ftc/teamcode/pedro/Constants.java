@@ -20,10 +20,10 @@ public class Constants {
 
     // 1) MECANUM -> AutoTune "Mecanum Procedure"
     public static MecanumConfig drivetrainConfig = new MecanumConfig(c -> {
-        c.frontLeftName.set("FE");
-        c.frontRightName.set("FD");
-        c.backLeftName.set("TE");
-        c.backRightName.set("TD");
+        c.frontLeftName.set("fe");
+        c.frontRightName.set("fd");
+        c.backLeftName.set("te");
+        c.backRightName.set("td");
         c.frontLeftDirection.set(DcMotorSimple.Direction.REVERSE);
         c.frontRightDirection.set(DcMotorSimple.Direction.FORWARD);
         c.backLeftDirection.set(DcMotorSimple.Direction.REVERSE);
